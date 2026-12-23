@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "llm-relay-lite-tools": {
+      "command": "node",
+      "args": [
+        "./tools/mcp-server.js"
+      ],
+      "env": {
+        "LLM_RELAY_LITE_TOKEN": "${LLM_RELAY_LITE_TOKEN}"
+      }
+    }
+  }
+}

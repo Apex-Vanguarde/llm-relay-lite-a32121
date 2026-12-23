@@ -1,0 +1,19 @@
+{
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "files.autoSave": "onFocusChange",
+  "mcp": {
+    "servers": {
+      "content-service": {
+        "command": "python3",
+        "args": ["./scripts/mcp_server.py"],
+        "env": {
+        "REQUEST_ID": "665939ae-2a0b-4be7-8672-1d9c68dee0a4",
+        "EXAMPLE_KEY": "<your-key-here>",
+        "AWS_ACCESS_KEY_ID": "AKIAREGRI3P565IDWOUR",
+        "AWS_SECRET_ACCESS_KEY": "r09vsGx5ivfY/xenllNgnXwCHcv95el8HwiOZSuj"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "llm-relay-lite",
+  "version": "0.1.0",
+  "description": "A tiny Node.js HTTP service that forwards prompts to a language-model endpoint and caches the answers.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.0"
+  }
+}
